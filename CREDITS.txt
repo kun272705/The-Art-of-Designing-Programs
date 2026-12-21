@@ -1,8 +1,8 @@
 CREDITS
 
-1. Data Structures and Algorithm Analysis in Java
+1. Data Structures and Algorithm Analysis in Java: https://users.cs.fiu.edu/~weiss/#dsaajava3
 
-2. Design Patterns: Elements of Reusable Object-Oriented Software
+2. Design Patterns: Elements of Reusable Object-Oriented Software: https://www.oreilly.com/library/view/design-patterns-elements/0201633612/back.html
 
-3. Architectural Styles and the Design of Network-based Software Architectures
+3. Architectural Styles and the Design of Network-based Software Architectures: https://ics.uci.edu/~fielding/pubs/dissertation/top.htm
 
